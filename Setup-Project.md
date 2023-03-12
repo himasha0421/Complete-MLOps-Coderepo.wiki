@@ -62,7 +62,7 @@ dvc add data/raw/wafer-dataset-main/Training_Batch_Files/*.csv data/raw/wafer-da
 **Note** dataset path change according to your path
 
 
-## STEP 8 Do the first commit and push to the remote repository
+## STEP 8. Do the first commit and push to the remote repository
 run below commands on by one -
 
 ```bash
@@ -76,12 +76,12 @@ git push -u origin main
 ```
 **note** replace USERNAME , REPONAME with your information
 
-## STEP 9 Create and checkout a development branch for our development
+## STEP 9. Create and checkout a development branch for our development
 ```bash
 git checkout -b dev
 ```
 
-## STEP 10 Add remote storage
+## STEP 10. Add remote storage
 ```bash
 dvc remote add -d storage gdrive://<DRIVE ID>
 
@@ -91,7 +91,7 @@ note create a google drive folder and replace the DRIVE_ID with the folder id
 
 ![image](https://user-images.githubusercontent.com/55790877/224533386-74249fa7-c507-4e1f-adf6-e82e676358d6.png)
 
-## STEP 11 Push the data to the remote storage
+## STEP 11. Push the data to the remote storage
 ```bash
 dvc push
 ```
@@ -101,7 +101,7 @@ Once you allow dvc to read and write on gdrive it'll give an access token which 
 Now the copy of your data will be pushed to the gdrive
 Above step will create a gdrive credential file (Now check next step).
 
-## STEP 12 Add Gdrive credential secrets in github repo secrets.
+## STEP 12. Add Gdrive credential secrets in github repo secrets.
 Find this credentials in the given path
 ```bash
 .dvc >> temp >> gdrive-user-credentials.json
